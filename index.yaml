@@ -23,6 +23,16 @@ entries:
       version: 1.0.0
   dag:
     - apiVersion: v2
+      appVersion: 0.6.4
+      created: "2026-11-30T01:21:28Z"
+      description: A Helm chart for DAG — deployment automation with GitOps
+      digest: 1b5bb9090482b17e83f3c91ebc1dd22c433338a4c50d8f1fa6aaab51fdaa535b
+      name: dag
+      type: application
+      urls:
+        - https://github.com/zyno-io/charts/releases/download/dag-0.6.4/dag-0.6.4.tgz
+      version: 0.6.4
+    - apiVersion: v2
       appVersion: 0.6.3
       created: "2026-11-02T23:18:28Z"
       description: A Helm chart for DAG — deployment automation with GitOps
@@ -509,4 +519,4 @@ entries:
       urls:
         - https://github.com/zyno-io/charts/releases/download/redis-0.2.0/redis-0.2.0.tgz
       version: 0.2.0
-generated: "2026-11-30T01:21:27.33783266Z"
+generated: "2026-11-30T05:10:00.201544063Z"
