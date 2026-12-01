@@ -419,6 +419,23 @@ entries:
   redis:
     - apiVersion: v2
       appVersion: 8.8.3
+      created: "2026-11-30T05:10:01Z"
+      description: Three-node Redis/Sentinel with unattended recovery and synchronized rolling handoff
+      digest: 185ff63f0fcc9f10534d9c88e141a53e46b9f55cc7479f0ac56cd56191a4b2c6
+      home: https://github.com/zyno-io/redis-ha
+      keywords:
+        - redis
+        - sentinel
+        - high-availability
+      name: redis
+      sources:
+        - https://github.com/zyno-io/redis-ha
+      type: application
+      urls:
+        - https://github.com/zyno-io/charts/releases/download/redis-0.4.1/redis-0.4.1.tgz
+      version: 0.4.1
+    - apiVersion: v2
+      appVersion: 8.8.3
       created: "2026-11-22T01:08:58Z"
       description: Three-node Redis/Sentinel with unattended recovery and synchronized rolling handoff
       digest: cdad25101c0b02c2cd7f371ca21585945944b7956e9d1a34d27aee20d066ea3e
@@ -519,4 +536,4 @@ entries:
       urls:
         - https://github.com/zyno-io/charts/releases/download/redis-0.2.0/redis-0.2.0.tgz
       version: 0.2.0
-generated: "2026-11-30T05:10:00.201544063Z"
+generated: "2026-12-01T00:05:54.907956258Z"
