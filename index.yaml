@@ -146,6 +146,31 @@ entries:
     - annotations:
         artifacthub.io/license: MIT
       apiVersion: v2
+      appVersion: v0.6.0
+      created: "2026-12-10T03:59:47Z"
+      description: Kubernetes import and export controller for Hemlig secrets
+      digest: 58e9fab5ba048a5ea6ec44a19e6432a228284ed8a8934b9be2420dac8f6abfce
+      home: https://github.com/zyno-io/hemlig
+      keywords:
+        - secrets
+        - kubernetes
+        - hemlig
+        - controller
+      kubeVersion: '>=1.28.0-0'
+      maintainers:
+        - email: oss@zyno.io
+          name: Zyno Consulting
+          url: https://github.com/zyno-io
+      name: hemlig-controller
+      sources:
+        - https://github.com/zyno-io/hemlig
+      type: application
+      urls:
+        - https://github.com/zyno-io/charts/releases/download/hemlig-controller-0.6.0/hemlig-controller-0.6.0.tgz
+      version: 0.6.0
+    - annotations:
+        artifacthub.io/license: MIT
+      apiVersion: v2
       appVersion: v0.5.0
       created: "2026-12-01T00:05:55Z"
       description: Kubernetes import and export controller for Hemlig secrets
@@ -561,4 +586,4 @@ entries:
       urls:
         - https://github.com/zyno-io/charts/releases/download/redis-0.2.0/redis-0.2.0.tgz
       version: 0.2.0
-generated: "2026-12-10T03:59:47.025846285Z"
+generated: "2026-12-10T07:25:33.502100189Z"
